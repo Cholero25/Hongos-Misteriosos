@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Sixtyfour&display=swap');
+html {
+
+meta{}
+box-sizing: border-box;
+}
+*:before, *:after {
+  box-sizing: inherit;
+}
+
+h1,h2,h3{
+  font-family: "Sixtyfour", serif;}
+p{font-family: "Pixelify Sans", serif;
+font-size: 1.5rem;}
+h3{
+  font-size: 1.5rem;
+  text-shadow: 0px 4px 3px #812626;
+}
+header {
+  width: 90%;
+  display: flex;
+  align-items:center;
+  justify-content: space-between;
+  padding-bottom: 0%;%}
+header nav ul{
+  display:flex;
+  align-items:center;
+  align-content: end;}
+header a{
+    text-decoration: none;
+    color:aliceblue;
+    letter-spacing: 3px;
+    font-family: "Pixelify Sans", serif ;}
+header a:hover{
+  background-color:#246e5f;
+}
+header img{
+  width: 90px;
+  height: 90px;
+}
+.tipo-hongos img{
+  width: 270px;
+  height: 250px;
+}
+h2{
+  margin-top: 0;}
+/*main*/
+main{
+  text-align: center;
+  background-color: #ff4d4d;
+  padding: 40px 0;}
+main section:first-of-type{
+  margin-top: 3rem;
+}
+section p{
+  width: 75%;
+  margin:1.7rem auto;
+  background-color: #a53232;
+  padding: 1.8rem;
+  border-radius: 15px;
+}
+
+section p a{
+  display: block;
+  background-color: #1f988a;
+  border: 2px solid #246e5f;
+  width: 25%;
+  margin: 1rem auto;
+  padding: 1rem;
+  text-decoration: none;
+  color:#493a32;
+  border-radius: 15px;
+}
+section p a:hover{
+  background-color:#246e5f;
+  color:whitesmoke;
+  border: 2px solid #3cb9a0;
+}
+body {
+    background-color:brown;
+    margin: 0%;
+    color: white
+}
+
+h3{font-family: "Sixtyfour", serif;}
+footer{background-color: #493a32;}
+img{border-radius: 15px;}
+
+.icono-potente{
+  display: inline-block
+  }
+.icono-hongo{
+  width: 50px;
+  height: 50px;
+}
+hr {
+  border: 0;
+  border-top: 3px solid #ffb3b3;
+  margin: 1em 0;
+}
+.peligrosidad a{ 
+  color:#246e5f;
+  text-decoration: none;
+  font-family: "Pixelify Sans", serif;
+  font-size: 1.5rem;
+}
+.peligrosidad a:hover{
+  background-color:#246e5f;
+  color:whitesmoke;
+}
+ul{
+   list-style:none ;
+  display:block;}
+footer p {
+  display: inline;
+  font-size: small;}
+footer{
+  margin-top:0;
+  padding-bottom: 1%;
+background-color:#a53232;
+text-align:center ;
+}
+footer img{
+  float:right;
+  width: 4%;}
+li{
+  margin-right: 5%;
+  margin-bottom: 3%;}
+.icono-insta{
+  width: 40px;
+}
+@media (min-width: 320px) and ( max-width: 1044px) {
+  section p a {
+    display: block;
+    width: 90%;
+    margin: 1rem auto;
+  }
+}
